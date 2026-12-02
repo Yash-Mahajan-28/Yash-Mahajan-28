@@ -398,13 +398,11 @@
 
 <br/>
 
-<!-- <div align="center">
+<div align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yash-Mahajan-28&layout=compact&theme=tokyonight&border_color=1E293B&bg_color=0D1117&title_color=38BDF8&text_color=94A3B8&hide_title=false" height="150" alt="Top Languages" />
-</div>
+</div> -->
 
-<br/>
-
-### 🐍 Contribution Activity Flow
+## 🐍 Contribution Activity Flow
 
 <div align="center">
   <picture>
@@ -414,7 +412,7 @@
   </picture>
 </div>
 
-<br/> -->
+<br/>
 
 ---
 
